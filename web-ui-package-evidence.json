@@ -1,10 +1,10 @@
 {
-  "commit": "4d7a8d30b867c2aa31e6d208f8f39b7f14118a6d",
-  "run": "45998747889",
+  "commit": "3b8e53f716547dc5593ec88384e58a1b2f22605c",
+  "run": "46000829775",
   "scope": "shared-compose-screen-browser-picker-local-core-download-no-server-processing",
   "kotlinRuntime": "wasmJs",
   "applicationWasm": [
-    "livephoto-ui.4023cfb56b0d5305ff20.wasm"
+    "livephoto-ui.65db448af5a16207b48f.wasm"
   ],
   "workerWasm": [
     "worker/livephoto-worker.6280f74d340050e726d9.wasm"
@@ -16,14 +16,14 @@
       "sha256": "c2152f56f55f2bd978dff0705f38db5d9f3f09cde06a39f4998091cb1c962eaa"
     },
     {
-      "path": "livephoto-ui.4023cfb56b0d5305ff20.wasm",
-      "bytes": 4070737,
-      "sha256": "5192c171df1db37e84f204b2b941c4172931c1619e5e32029d637ddbbe5bf13d"
+      "path": "livephoto-ui.65db448af5a16207b48f.wasm",
+      "bytes": 4070922,
+      "sha256": "09b1c5c5a73bac0b907ba0bbf525c110b67a997bd36a22b5d6316ebbf4b5af95"
     },
     {
       "path": "livephoto-ui.js",
       "bytes": 929995,
-      "sha256": "85bdfa1e38ae8ed462070165007a10b3e1aa11f6addfda41ff37a1e03376689e"
+      "sha256": "b6e5f259a714afd52cab0cd89815153ce95b6459481d80d6e0ba6efd504d6973"
     },
     {
       "path": "livephoto-ui.js.LICENSE.txt",
@@ -51,19 +51,14 @@
       "sha256": "45b2d2806bcefa2325de67e3dcce1937676dc6bd089f36908301b51a6277c645"
     },
     {
-      "path": "worker/livephoto-worker.6280f74d340050e726d9.wasm",
-      "bytes": 1481725,
-      "sha256": "05157aad455b57d9037995b79b0fc2dd9de372d15c9290389b8484316bc6468a"
+      "path": "fonts/NotoSansSC-Regular.otf",
+      "bytes": 8331336,
+      "sha256": "faa6c9df652116dde789d351359f3d7e5d2285a2b2a1f04a2d7244df706d5ea9"
     },
     {
-      "path": "worker/livephoto-worker.js",
-      "bytes": 13098,
-      "sha256": "a95a9cef6812a4298fcd72c4628b05fd0bb2aaed52f0138b540f016aec00481f"
-    },
-    {
-      "path": "worker/livephoto-worker.js.map",
-      "bytes": 39894,
-      "sha256": "3e71e33a09231b2c6cd1345ebe4fd60aebab6650f819f4fbd9f51b922160b0c2"
+      "path": "fonts/OFL.txt",
+      "bytes": 4301,
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
     },
     {
       "path": "media/core-runtime.mjs",
@@ -116,14 +111,19 @@
       "sha256": "f6b86654a1bd02f80e7cb23c35122de77f5e8f846073a67ab260f785cd90d082"
     },
     {
-      "path": "fonts/NotoSansSC-Regular.otf",
-      "bytes": 8331336,
-      "sha256": "faa6c9df652116dde789d351359f3d7e5d2285a2b2a1f04a2d7244df706d5ea9"
+      "path": "worker/livephoto-worker.6280f74d340050e726d9.wasm",
+      "bytes": 1481725,
+      "sha256": "05157aad455b57d9037995b79b0fc2dd9de372d15c9290389b8484316bc6468a"
     },
     {
-      "path": "fonts/OFL.txt",
-      "bytes": 4301,
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
+      "path": "worker/livephoto-worker.js",
+      "bytes": 13098,
+      "sha256": "a95a9cef6812a4298fcd72c4628b05fd0bb2aaed52f0138b540f016aec00481f"
+    },
+    {
+      "path": "worker/livephoto-worker.js.map",
+      "bytes": 39894,
+      "sha256": "3e71e33a09231b2c6cd1345ebe4fd60aebab6650f819f4fbd9f51b922160b0c2"
     }
   ]
 }
