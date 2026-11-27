@@ -1,10 +1,10 @@
 {
-  "commit": "cf5830a231cf56cb3c6f245d0cfddb35eeb163d3",
-  "run": "42370318199",
+  "commit": "421199bba9a5dd1073faec177eb8e9b471bbe4f7",
+  "run": "45958435318",
   "scope": "shared-compose-screen-browser-picker-local-core-download-no-server-processing",
   "kotlinRuntime": "wasmJs",
   "applicationWasm": [
-    "livephoto-ui.48b7446e0848cb292f53.wasm"
+    "livephoto-ui.e00d1195a7e04d4fb0eb.wasm"
   ],
   "workerWasm": [
     "worker/livephoto-worker.effdb28943a59599c418.wasm"
@@ -16,14 +16,14 @@
       "sha256": "c2152f56f55f2bd978dff0705f38db5d9f3f09cde06a39f4998091cb1c962eaa"
     },
     {
-      "path": "livephoto-ui.48b7446e0848cb292f53.wasm",
-      "bytes": 4053313,
-      "sha256": "738afbade867aa7959400e630f8da9e2a6099a68aa1fcf6362d9b05f08363690"
+      "path": "livephoto-ui.e00d1195a7e04d4fb0eb.wasm",
+      "bytes": 4070673,
+      "sha256": "5259427278e72868400596c5d67a2f539b1fd9bfa0c8dd1b88f92c8f74192a8b"
     },
     {
       "path": "livephoto-ui.js",
       "bytes": 929995,
-      "sha256": "72a3da27411dfcefe7137286620941ec749c160cc759fe628c8c017eadda6b9f"
+      "sha256": "54afde3968a9fb1414af18b0ceb611315d76d7f2b9c99f319394dc07bb416203"
     },
     {
       "path": "livephoto-ui.js.LICENSE.txt",
@@ -49,16 +49,6 @@
       "path": "ui-task-runtime.mjs",
       "bytes": 4317,
       "sha256": "45b2d2806bcefa2325de67e3dcce1937676dc6bd089f36908301b51a6277c645"
-    },
-    {
-      "path": "fonts/NotoSansSC-Regular.otf",
-      "bytes": 8331336,
-      "sha256": "faa6c9df652116dde789d351359f3d7e5d2285a2b2a1f04a2d7244df706d5ea9"
-    },
-    {
-      "path": "fonts/OFL.txt",
-      "bytes": 4301,
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
     },
     {
       "path": "media/core-runtime.mjs",
@@ -124,6 +114,16 @@
       "path": "worker/livephoto-worker.js.map",
       "bytes": 39894,
       "sha256": "3e71e33a09231b2c6cd1345ebe4fd60aebab6650f819f4fbd9f51b922160b0c2"
+    },
+    {
+      "path": "fonts/NotoSansSC-Regular.otf",
+      "bytes": 8331336,
+      "sha256": "faa6c9df652116dde789d351359f3d7e5d2285a2b2a1f04a2d7244df706d5ea9"
+    },
+    {
+      "path": "fonts/OFL.txt",
+      "bytes": 4301,
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
     }
   ]
 }
