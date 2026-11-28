@@ -1,6 +1,6 @@
 {
-  "commit": "0366e3e5d1dc4b98daa93d696aa151cf64b3eb6e",
-  "run": "46111689670",
+  "commit": "5d4172dd5f331871ef10f68a7c76105dad6c4f90",
+  "run": "46119572486",
   "scope": "shared-compose-screen-browser-picker-local-core-download-no-server-processing",
   "kotlinRuntime": "wasmJs",
   "applicationWasm": [
@@ -12,8 +12,8 @@
   "files": [
     {
       "path": "index.html",
-      "bytes": 2885,
-      "sha256": "c37eaf0cc652cbf4ba385b1b5f7341d89604b68b33efbbd2fbe61057815ad38d"
+      "bytes": 3328,
+      "sha256": "a386e71e032dfd72ab6c7a73da7ae10060524fe575cbf81352b4843f6d230ffc"
     },
     {
       "path": "livephoto-ui.e0a21da9171720667a1c.wasm",
@@ -49,16 +49,6 @@
       "path": "ui-task-runtime.mjs",
       "bytes": 4643,
       "sha256": "e2681e7a312180604d29ea241b33412835de0cc04b0ce56224bac7b27a2de8cb"
-    },
-    {
-      "path": "fonts/NotoSansSC-Regular.otf",
-      "bytes": 8331336,
-      "sha256": "faa6c9df652116dde789d351359f3d7e5d2285a2b2a1f04a2d7244df706d5ea9"
-    },
-    {
-      "path": "fonts/OFL.txt",
-      "bytes": 4301,
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
     },
     {
       "path": "media/core-runtime.mjs",
@@ -124,6 +114,16 @@
       "path": "worker/livephoto-worker.js.map",
       "bytes": 40021,
       "sha256": "585c868f21cc6be23bba5acffcbb16cc6e1575662d153d91b03b9de0e6b32374"
+    },
+    {
+      "path": "fonts/NotoSansSC-Regular.otf",
+      "bytes": 8331336,
+      "sha256": "faa6c9df652116dde789d351359f3d7e5d2285a2b2a1f04a2d7244df706d5ea9"
+    },
+    {
+      "path": "fonts/OFL.txt",
+      "bytes": 4301,
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
     }
   ]
 }
