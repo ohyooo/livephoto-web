@@ -1,10 +1,10 @@
 {
-  "commit": "3b8e53f716547dc5593ec88384e58a1b2f22605c",
-  "run": "46000829775",
+  "commit": "4a9a2ecc047fc376a8399cfc3622c71b73acae4c",
+  "run": "46088042400",
   "scope": "shared-compose-screen-browser-picker-local-core-download-no-server-processing",
   "kotlinRuntime": "wasmJs",
   "applicationWasm": [
-    "livephoto-ui.65db448af5a16207b48f.wasm"
+    "livephoto-ui.cd553705870f2d35b747.wasm"
   ],
   "workerWasm": [
     "worker/livephoto-worker.6280f74d340050e726d9.wasm"
@@ -16,14 +16,14 @@
       "sha256": "c2152f56f55f2bd978dff0705f38db5d9f3f09cde06a39f4998091cb1c962eaa"
     },
     {
-      "path": "livephoto-ui.65db448af5a16207b48f.wasm",
-      "bytes": 4070922,
-      "sha256": "09b1c5c5a73bac0b907ba0bbf525c110b67a997bd36a22b5d6316ebbf4b5af95"
+      "path": "livephoto-ui.cd553705870f2d35b747.wasm",
+      "bytes": 4078991,
+      "sha256": "2f1a0c580655a483d23d061abb3769240ad3102030da5d795f101564afeaefda"
     },
     {
       "path": "livephoto-ui.js",
       "bytes": 929995,
-      "sha256": "b6e5f259a714afd52cab0cd89815153ce95b6459481d80d6e0ba6efd504d6973"
+      "sha256": "a4a9b88a94035e6621492d35a12ab9d172bc4b15f0325d50a5726271f7b903c9"
     },
     {
       "path": "livephoto-ui.js.LICENSE.txt",
