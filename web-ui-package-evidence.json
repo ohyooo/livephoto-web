@@ -1,13 +1,13 @@
 {
-  "commit": "415996b6110d04afe8608007f5378a9cb06793b7",
-  "run": "46105518559",
+  "commit": "0366e3e5d1dc4b98daa93d696aa151cf64b3eb6e",
+  "run": "46111689670",
   "scope": "shared-compose-screen-browser-picker-local-core-download-no-server-processing",
   "kotlinRuntime": "wasmJs",
   "applicationWasm": [
-    "livephoto-ui.be5919af4758fe0a3b63.wasm"
+    "livephoto-ui.e0a21da9171720667a1c.wasm"
   ],
   "workerWasm": [
-    "worker/livephoto-worker.c28e0d18d008997776c1.wasm"
+    "worker/livephoto-worker.35f4ccf3199eee3e2524.wasm"
   ],
   "files": [
     {
@@ -16,14 +16,14 @@
       "sha256": "c37eaf0cc652cbf4ba385b1b5f7341d89604b68b33efbbd2fbe61057815ad38d"
     },
     {
-      "path": "livephoto-ui.be5919af4758fe0a3b63.wasm",
-      "bytes": 4085677,
-      "sha256": "35b69326415f5f7354824756f6353d5ab237bd6a89432c60aaa44da6b448d7c3"
+      "path": "livephoto-ui.e0a21da9171720667a1c.wasm",
+      "bytes": 4089424,
+      "sha256": "7b19bba6094c75e98464a9923f9c377105d0e9124aba4abfcdd626362e0550cc"
     },
     {
       "path": "livephoto-ui.js",
       "bytes": 930215,
-      "sha256": "f5cd762487c6967f67e69fd33c2d1762a1624f44d765e61cec658fab2c6c9292"
+      "sha256": "4d695d1b4efa92da6e9812deadae38080b19b0eeedd31409808ca2f1b1a3832a"
     },
     {
       "path": "livephoto-ui.js.LICENSE.txt",
@@ -111,14 +111,14 @@
       "sha256": "f6b86654a1bd02f80e7cb23c35122de77f5e8f846073a67ab260f785cd90d082"
     },
     {
-      "path": "worker/livephoto-worker.c28e0d18d008997776c1.wasm",
+      "path": "worker/livephoto-worker.35f4ccf3199eee3e2524.wasm",
       "bytes": 1483540,
-      "sha256": "9d095a53c5839ffae2d58512b93c14d0c44cb191f8e36e114be0a8c29b2108f7"
+      "sha256": "0172579c1edfd5047abd7c35a880b13bcedd34714ef33979648d7e5d3291ba7b"
     },
     {
       "path": "worker/livephoto-worker.js",
       "bytes": 13138,
-      "sha256": "792c0d0b9284452b0ea17ffc18e67fe0084c679f3a7752dbc386802d6fc7e49c"
+      "sha256": "6e0bf9fcd052d718e5bf7ec669d13239c59bb9b7e00739dac01aa4c8d485ff36"
     },
     {
       "path": "worker/livephoto-worker.js.map",
